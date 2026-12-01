@@ -7,6 +7,15 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
+## Cloudflare Workers
+
+With Node 24.22 or later on the Node 24 line, run `npm ci`, then
+`npm run dev` for local development or `npm run build` to type-check and
+build the Worker. `npm run cf-typegen` generates the runtime types.
+
+Run `npx cf deploy --dry-run` to validate the Cloudflare build. To publish,
+authenticate with `npx cf auth login` and run `npm run deploy`.
+
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
